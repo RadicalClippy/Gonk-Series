@@ -1,53 +1,23 @@
-# Gonk Series
-A Collection of my Minecraft modpacks
+# 📦 ClippyPackVault
+
+A collection and archive of Minecraft modpacks created and maintained by CL1PPY.
+
+This repository contains configuration files, scripts, manifests,
+changelogs, resource packs, server files, and development resources
+for my Minecraft modpacks.
+
 ## Modpacks
-**Gonk-Fi 2: Electric Boogaloo**
 
-[Curseforge](https://www.curseforge.com/minecraft/modpacks/gonk-fi-2-electric-boogaloo)
+| Modpack | Minecraft | Loader | Status |
+|---------|-----------|--------|--------|
+| Astrocraft | 1.20.1 | Fabric | 🟢 Active |
+| Gonk-Fi Legacy | 1.12.2 | Forge | 🟡 Maintenance |
+| Pack Name | 1.21.1 | NeoForge | 🧪 Experimental |
 
-[Technic](https://www.technicpack.net/modpack/gonk-fi-2-electric-boogaloo.1953257)
+## Status
 
-[File](https://github.com/RadicalNugz/Gonk-Series/releases/tag/GonkFi)
-
-**Poke Gonk**
-
-[Curseforge](https://www.curseforge.com/minecraft/modpacks/pixelgonk)
-
-[Technic](https://www.technicpack.net/modpack/pixelgonk.1950387)
-
-[File](https://github.com/RadicalNugz/Gonk-Series/releases/tag/PixelGonk)
-
-**Prehistoric Gonkz**
-
-[Curesforge](https://www.curseforge.com/minecraft/modpacks/prehistoric-gonkz)
-
-**Doctor Gonkers**
-
-> Soon..
-
-**Gonking Around**
-
-> Soon..
-
-**Gonk Adventures**
-
-> Soon..
-
-**Gonking Through Time 'N Space**
-
-> Soon..
-
-**Gonk-Fi**
-
-> Soon..
-
-## Legacy Modpacks
-
-**Gonk Space Adventures (Gonk-Fi)**
-
-[File](https://github.com/RadicalNugz/Gonk-Series/tree/Gonk-Fi)
-
-**Gonk Pandemic**
-
-> Soon..
-
+🟢 Active  
+🟡 Maintenance  
+🧪 Experimental  
+🔵 Legacy  
+⚫ Archived
